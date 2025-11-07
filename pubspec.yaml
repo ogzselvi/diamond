@@ -1,0 +1,60 @@
+name: diamond_fit
+description: Diamond Fit & Beauty Center - Pilates & Sports Center Management App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Components
+  cupertino_icons: ^1.0.6
+
+  # State Management
+  provider: ^6.1.1
+
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.6
+
+  # Navigation
+  go_router: ^12.1.3
+
+  # Date & Time
+  intl: ^0.18.1
+  table_calendar: ^3.0.9
+
+  # UI/UX
+  flutter_svg: ^2.0.9
+  google_fonts: ^6.1.0
+
+  # Charts & Reports
+  fl_chart: ^0.65.0
+
+  # Forms & Validation
+  mask_text_input_formatter: ^2.7.0
+
+  # Utils
+  uuid: ^4.2.2
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+
+  # fonts:
+  #   - family: Custom
+  #     fonts:
+  #       - asset: assets/fonts/Custom-Regular.ttf
